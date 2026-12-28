@@ -53,7 +53,7 @@ The tools are run as separate programs. None of their source code is included in
 
 ## This repository
 
-The course code licence is chosen by the author before the repository is made public.
+The course code is released under the Apache License 2.0 (see LICENSE).
 The earlier Inside Silicon analog layout series used Apache 2.0.
 
 © 2026 Inside Silicon. All rights reserved for the videos and their scripts.

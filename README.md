@@ -31,6 +31,6 @@ Then follow the episodes: each video names the `flows/` script it runs.
 See [CREDITS_AND_LICENSES.md](CREDITS_AND_LICENSES.md) for every tool, the PDK and the Python packages
 used, with their licences and attribution notes.
 
-The licence for this course code will be added before the repository is made public.
+The course code is released under the Apache License 2.0. See [LICENSE](LICENSE).
 
 © 2026 Inside Silicon
